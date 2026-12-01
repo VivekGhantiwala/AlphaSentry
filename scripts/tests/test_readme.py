@@ -79,7 +79,7 @@ def test_readme_is_current_reproducible_and_truthful() -> None:
     assert lines.index("## What you can do in 60 seconds") < len(lines) / 3
     assert (
         lines[4]
-        == "> **Machine-prepared · pending owner walkthrough.** Independent portfolio project. "
+        == "> **Draft · pending owner walkthrough.** Independent portfolio project. "
         "Not an employer product, trading service, or validated market model."
     )
     assert "Python >= 3.11.5" in readme

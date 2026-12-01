@@ -8,12 +8,12 @@
     "py_passed": "Collected pytest cases without a skip outcome in that successful run.",
     "py_skipped": "Collected pytest cases reported as skipped by JUnit, including expected failures reported as skips."
   },
-  "docs_words": 25564,
+  "docs_words": 25651,
   "fe_units": 113,
   "provenance": {
     "basis": "Current working-tree files and test runs, not a staged or committed checkout. HEAD and Git dirtiness (excluding .local) are recorded before running tests or writing outputs. File counts use tracked and unignored untracked paths, excluding ignored paths and absent working-tree files.",
-    "dirty": false,
-    "head": "ba71e107c80a08d5927c21b3e78a9b0f2dc01eb1"
+    "dirty": true,
+    "head": "4eafa751a16d19170902ccac82f8ef15214a5ea9"
   },
   "py_collected": 832,
   "py_passed": 831,
