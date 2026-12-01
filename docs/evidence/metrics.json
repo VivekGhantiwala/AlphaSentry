@@ -1,5 +1,5 @@
 {
-  "code_lines": 31675,
+  "code_lines": 31633,
   "definitions": {
     "code_lines": "Physical lines in scoped UTF-8 source and tests, including blank and comment lines and a final unterminated line.",
     "docs_words": "Whitespace-separated tokens in the scoped UTF-8 Markdown, including Markdown syntax and code blocks.",
@@ -8,12 +8,12 @@
     "py_passed": "Collected pytest cases without a skip outcome in that successful run.",
     "py_skipped": "Collected pytest cases reported as skipped by JUnit, including expected failures reported as skips."
   },
-  "docs_words": 27875,
+  "docs_words": 25564,
   "fe_units": 113,
   "provenance": {
     "basis": "Current working-tree files and test runs, not a staged or committed checkout. HEAD and Git dirtiness (excluding .local) are recorded before running tests or writing outputs. File counts use tracked and unignored untracked paths, excluding ignored paths and absent working-tree files.",
-    "dirty": true,
-    "head": "fc8821f5238d259c789823e54666a48a00e42cee"
+    "dirty": false,
+    "head": "ba71e107c80a08d5927c21b3e78a9b0f2dc01eb1"
   },
   "py_collected": 832,
   "py_passed": 831,
