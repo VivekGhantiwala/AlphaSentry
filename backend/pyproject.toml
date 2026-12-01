@@ -8,11 +8,11 @@ version = "0.1.0"
 description = "Leakage-aware market research foundations for AlphaSentry"
 requires-python = ">=3.11"
 dependencies = [
-  "fastapi==0.162.0",
-  "uvicorn==0.52.1",
+  "fastapi==0.165.0",
+  "uvicorn==0.55.0",
   "numpy==1.26.4",
   "pandas==2.3.3",
-  "scikit-learn==1.7.1",
+  "scikit-learn==1.9.1",
 ]
 
 [project.optional-dependencies]
@@ -22,7 +22,7 @@ intelligence = [
   "yfinance>=1.8,<2",
   "nse>=5.2,<6",
   "feedparser>=6.0.14,<7",
-  "httpx>=0.28.1,<0.29",
+  "httpx>=0.28.1,<0.30",
   "tzdata>=2026.6",
   "soupsieve>=4.0,<5",
 ]
@@ -32,13 +32,13 @@ dev = [
   "mypy==2.4.1",
   "pytest-cov==7.1.0",
   "pandas-stubs==2.3.3.260113",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "feedparser==6.0.14",
-  "httpx2==2.16.0",
-  "pytest==9.0.3",
+  "httpx2==2.16.2",
+  "pytest==9.2.0",
 ]
 report = [
-  "matplotlib==3.7.5",
+  "matplotlib==3.11.2",
   "pillow==13.0.0",
 ]
 
