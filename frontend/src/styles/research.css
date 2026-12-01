@@ -1,0 +1,52 @@
+
+.research-panel header { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.research-panel h2 { font-size: .9rem; margin: 0; }
+.date-grid { display: grid; gap: 12px; margin: 18px 0; }
+.date-grid div { align-items: center; display: flex; justify-content: space-between; }
+.date-grid dt { color: var(--muted); font-size: 0.73rem; }
+.date-grid dd { margin: 0; }
+.date-grid input { background: var(--recess); border: 1px solid var(--line); border-radius: 3px; color: var(--ink); font-size: 0.72rem; padding: 5px 6px; }
+.research-result { background: var(--recess); border: 1px solid var(--line); border-radius: 4px; color: var(--muted); font-size: 0.8rem; line-height: 1.6; min-height: 142px; padding: 14px; }
+.research-result strong { color: var(--ink); display: block; font-size: 0.94rem; margin: 10px 0 6px; }
+.research-result p { margin: 0; }
+.status-dot { background: var(--amber); border-radius: 50%; display: inline-block; height: 7px; margin-right: 7px; width: 7px; }
+.status-dot.unavailable { background: var(--fall); }
+.status-dot.available { background: var(--rise); }
+.assumption-note { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; }
+.assumption-note span { color: var(--faint); font-size: 0.69rem; letter-spacing: .1em; text-transform: uppercase; }
+.assumption-note p { color: var(--muted); font-size: 0.76rem; line-height: 1.6; }
+.assumption-note ul, .validation-limitations ul { color: var(--muted); font-size: 0.74rem; line-height: 1.6; margin: 8px 0 0; padding-left: 16px; }
+.context-note, .limitation-copy { color: var(--muted); font-size: 0.75rem; line-height: 1.55; margin: 8px 0 0; }
+.density-switch { background: var(--recess); border: 1px solid var(--line); border-radius: 4px; display: grid; grid-template-columns: 1fr 1fr; margin-top: 14px; padding: 2px; }
+.density-switch button { background: transparent; border: 0; border-radius: 3px; color: var(--muted); cursor: pointer; font-size: 0.72rem; min-height: 28px; transition: background 140ms ease, color 140ms ease, transform 120ms var(--ease-out); }
+.density-switch button[aria-pressed="true"] { background: var(--blue-wash); color: var(--blue); }
+.provenance-grid, .validation-identity { display: grid; gap: 1px; margin: 16px 0 0; }
+.provenance-grid div, .validation-identity div { background: var(--recess); display: grid; gap: 4px; padding: 9px 10px; }
+.provenance-grid dt, .validation-identity dt { color: var(--faint); font-size: 0.67rem; letter-spacing: .08em; text-transform: uppercase; }
+.provenance-grid dd, .validation-identity dd { color: var(--ink); font-family: "Roboto Mono", ui-monospace, monospace; font-size: 0.72rem; margin: 0; overflow-wrap: anywhere; }
+.evidence-availability { display: grid; gap: 8px; margin-top: 16px; }
+.evidence-availability div { border-left: 1px solid var(--line); padding-left: 10px; }
+.evidence-availability strong { font-size: 0.76rem; }
+.evidence-availability p { color: var(--muted); font-size: 0.72rem; line-height: 1.5; margin: 4px 0 0; }
+.validation-link { background: var(--blue); border: 0; border-radius: 4px; color: var(--on-blue); cursor: pointer; font-size: 0.76rem; font-weight: 750; margin-top: 16px; min-height: 34px; padding: 0 12px; transition: filter 140ms ease, transform 120ms var(--ease-out); width: 100%; }
+.validation-link:hover { filter: brightness(1.08); }
+.validation-view { min-width: 0; }
+.validation-heading { align-items: flex-start; display: flex; gap: 12px; justify-content: space-between; }
+.validation-heading p { color: var(--muted); font-size: 0.74rem; line-height: 1.5; margin: 7px 0 0; }
+.validation-heading .text-button { flex: 0 0 auto; }
+.validation-state { color: var(--muted); font-size: 0.78rem; line-height: 1.6; padding: 18px 0; }
+.validation-metrics { display: grid; gap: 1px; grid-template-columns: 1fr 1fr; margin: 16px 0 0; }
+.validation-metric { background: var(--recess); min-width: 0; padding: 9px; }
+.validation-metric dt { color: var(--faint); font-size: 0.66rem; line-height: 1.35; text-transform: uppercase; }
+.validation-metric dd { font-family: "Roboto Mono", ui-monospace, monospace; font-size: 0.82rem; margin: 5px 0 0; }
+.validation-metric small { color: var(--muted); display: block; font-size: 0.68rem; line-height: 1.5; margin-top: 6px; }
+.fold-evidence, .reliability-evidence, .validation-limitations { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 16px; }
+.section-heading { display: grid; gap: 8px; }
+.section-heading h3 { font-size: 0.86rem; margin: 0; }
+.section-heading code { color: var(--muted); font-size: 0.68rem; line-height: 1.55; white-space: normal; }
+.fold-list { display: grid; gap: 6px; margin-top: 12px; }
+.fold-list article { background: var(--recess); border: 1px solid var(--line); border-radius: 3px; display: grid; gap: 4px; padding: 9px; }
+.fold-list strong { font-size: 0.74rem; }
+.fold-list span, .fold-list small { color: var(--muted); font-size: 0.69rem; overflow-wrap: anywhere; }
+.reliability-evidence .table-scroll { margin-top: 12px; }
+.validation-limitations li + li { margin-top: 5px; }

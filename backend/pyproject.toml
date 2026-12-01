@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=84.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphasentry"
+version = "0.1.0"
+description = "Leakage-aware market research foundations for AlphaSentry"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.162.0",
+  "uvicorn==0.52.1",
+  "numpy==1.26.4",
+  "pandas==2.3.3",
+  "scikit-learn==1.7.1",
+]
+
+[project.optional-dependencies]
+# Intelligence requires patched CPython >=3.11.5 (Soup Sieve security floor).
+# PEP 621 cannot scope requires-python to an extra; base >=3.11 stays unchanged.
+intelligence = [
+  "yfinance>=1.8,<2",
+  "nse>=5.2,<6",
+  "feedparser>=6.0.14,<7",
+  "httpx>=0.28.1,<0.29",
+  "tzdata>=2026.6",
+  "soupsieve>=4.0,<5",
+]
+# TA-Lib is disabled; no optional ABI/parity/pattern-coverage claim.
+dev = [
+  "ruff==0.17.6",
+  "mypy==2.4.1",
+  "pytest-cov==7.1.0",
+  "pandas-stubs==2.3.3.260113",
+  "httpx==0.28.1",
+  "feedparser==6.0.14",
+  "httpx2==2.16.0",
+  "pytest==9.0.3",
+]
+report = [
+  "matplotlib==3.7.5",
+  "pillow==13.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.format]
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_ignores = true
+no_implicit_optional = true
+check_untyped_defs = true
+
+# These exact third-party imports emitted import-untyped with the pinned stack.
+# Internal modules remain checked; only missing upstream type information is tolerated.
+[[tool.mypy.overrides]]
+module = [
+  "sklearn", "sklearn.impute", "sklearn.linear_model", "sklearn.metrics",
+  "sklearn.pipeline", "sklearn.preprocessing", "feedparser", "nse",
+  "yfinance", "yfinance.exceptions",
+]
+ignore_missing_imports = true

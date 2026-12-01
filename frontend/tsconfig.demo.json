@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": [
+    "src",
+    "demo/**/*.ts",
+    "demo/**/*.tsx",
+    "vite.demo.config.ts",
+    "playwright.demo.config.ts"
+  ],
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx"
+  ]
+}

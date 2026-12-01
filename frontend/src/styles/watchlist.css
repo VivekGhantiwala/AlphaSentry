@@ -1,0 +1,33 @@
+.watchlist { padding: 22px 16px 16px; border-bottom: 1px solid var(--line); flex: 0 0 auto; max-height: 230px; overflow: auto; }
+.watchlist header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+.watchlist h2, .discovery-heading h2 { font-size: .86rem; margin: 0; }
+.watchlist header > span { color: var(--muted); font-size: .6rem; }
+.watchlist > button { display: flex; align-items: center; justify-content: space-between; background: transparent; border: 1px solid transparent; border-radius: 4px; width: 100%; padding: 9px 10px; cursor: pointer; }
+.watchlist > button[aria-pressed="true"] { background: var(--blue-wash); border-color: var(--line); }
+.watchlist button span { font-size: .76rem; font-weight: 700; }
+.watchlist button small { font-size: .61rem; color: var(--muted); }
+.watchlist p { color: var(--muted); font-size: .72rem; }
+.instrument-search { padding: 20px 12px 8px; }
+.discovery-heading { margin: 0 4px 14px; display: flex; align-items: baseline; gap: 10px; justify-content: space-between; }
+.discovery-heading > span { color: var(--muted); font-size: .6rem; }
+.search-field { position: relative; }
+.search-field > svg { width: 17px; height: 17px; position: absolute; top: 13px; left: 10px; color: var(--muted); pointer-events: none; }
+.search-field kbd { color: var(--faint); border: 1px solid var(--line); padding: 0 5px; border-radius: 3px; font-size: .7rem; position: absolute; right: 9px; top: 11px; }
+.search-field input { padding-left: 34px; padding-right: 30px; font-size: .74rem; min-height: 44px; }
+.search-field:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+.search-field input:focus { outline: none; }
+.search-field:focus-within kbd { display: none; }
+.discovery-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.discovery-filters select { background: var(--recess); color: var(--muted); border: 1px solid var(--line); padding: 4px 5px; min-width: 0; border-radius: 4px; font-size: .64rem; }
+.results-caption { display: flex; justify-content: space-between; color: var(--faint); font-size: .59rem; margin: 20px 4px 7px; }
+.instrument-results { gap: 0; margin-top: 0; }
+.instrument-result { flex-shrink: 0; padding: 11px 6px; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); gap: 9px; min-height: 60px; }
+.instrument-result[aria-pressed="true"] { background: var(--blue-wash); border-color: var(--line); }
+.instrument-avatar { display: grid; place-items: center; width: 30px; height: 30px; background: var(--raised); border: 1px solid var(--line); border-radius: 6px; font-size: .6rem; color: var(--muted); flex-shrink: 0; }
+.instrument-name { min-width: 0; flex: 1; }
+.instrument-result strong { font: 700 .73rem Manrope, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.instrument-result small { font-size: .61rem; max-width: 100%; }
+.instrument-meta { font-size: .57rem; text-align: right; }
+.instrument-meta small { font-size: .53rem; }
+.catalog-note { padding: 15px 16px; }
+.catalog-note small { line-height: 1.7; }

@@ -1,0 +1,11 @@
+:root { --ease-drawer: cubic-bezier(.32, .72, 0, 1); }
+:root[data-input-mode="keyboard"] * { transition-duration: 0s !important; }
+:root[data-input-mode="pointer"] button:active:not(:disabled) { transform: scale(.98); }
+:root[data-input-mode="pointer"] .strategy-leg {
+  transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+  @starting-style { opacity: 0; transform: translateY(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; }
+  :root[data-input-mode] button:active:not(:disabled), .strategy-leg { transform: none !important; }
+}

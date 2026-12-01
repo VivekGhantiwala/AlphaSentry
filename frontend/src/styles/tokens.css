@@ -1,0 +1,50 @@
+@font-face { font-family: Manrope; src: url('/fonts/manrope-regular.ttf') format('truetype'); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: Manrope; src: url('/fonts/manrope-bold.ttf') format('truetype'); font-weight: 600 800; font-display: swap; }
+@font-face { font-family: 'Chakra Petch'; src: url('/fonts/chakra-petch-semibold.ttf') format('truetype'); font-weight: 500 700; font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  --ground: #0c1117;
+  --surface: #121b26;
+  --raised: #182432;
+  --recess: #0f1721;
+  --ink: #e1eaf4;
+  --muted: #96a9bf;
+  --faint: #92a4b8;
+  --line: #293848;
+  --grid: #233140;
+  --blue: #8ab4f3;
+  --blue-wash: #1b314c;
+  --orange: #d95926;
+  --aqua: #199e70;
+  --rise: #81c4a7;
+  --fall: #ed9593;
+  --amber: #f0bd78;
+  --on-blue: #07131f;
+  --shadow: 0 18px 60px #02060b4d;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ground: #e9eef4;
+  --surface: #f7f9fc;
+  --raised: #ffffff;
+  --recess: #e3eaf2;
+  --ink: #1c2c42;
+  --muted: #52657d;
+  --faint: #61748b;
+  --line: #ccd6e2;
+  --grid: #dce3ec;
+  --blue: #245b9f;
+  --blue-wash: #dce8f8;
+  --orange: #eb6834;
+  --aqua: #1baf7a;
+  --rise: #226448;
+  --fall: #a5373a;
+  --amber: #8a5d00;
+  --on-blue: #ffffff;
+  --shadow: 0 18px 48px #52657d24;
+}

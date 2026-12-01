@@ -1,0 +1,49 @@
+
+@media (min-width: 1181px) {
+  .workspace { height: calc(100dvh - 64px); min-height: 0; overflow: hidden; }
+  .universe-panel, .research-panel, .signal-room { min-height: 0; overflow-y: auto; }
+}
+
+@media (max-width: 1180px) {
+  .workspace { grid-template-columns: 250px minmax(500px, 1fr); }
+  .research-panel { border-left: 0; border-top: 1px solid var(--line); grid-column: 1 / -1; }
+  .research-panel { display: block; }
+  .research-panel header { border-bottom: 1px solid var(--line); }
+  .date-grid { margin: 0; }
+  .assumption-note { border-top: 0; margin-top: 0; padding-top: 0; }
+}
+
+@media (max-width: 780px) {
+  .topbar { grid-template-columns: 1fr auto; }
+  .route-line { display: none; }
+  .workspace { display: block; }
+  .universe-panel { border-bottom: 1px solid var(--line); border-right: 0; max-height: 270px; }
+  .instrument-results { max-height: 140px; }
+  .signal-room { padding: 8px; }
+  .research-panel { display: block; }
+  .research-panel > * + * { margin-top: 16px; }
+  .chart-frame, .chart-canvas { height: 410px; min-height: 410px; }
+  .chart-heading { align-items: flex-start; gap: 10px; }
+  .chart-heading-actions { align-items: flex-end; flex-direction: column-reverse; }
+  .series-legend { flex-wrap: wrap; justify-content: flex-end; }
+}
+
+@media (max-width: 480px) {
+  .topbar { padding: 0 10px; }
+  .wordmark { font-size: 0.78rem; letter-spacing: .12em; }
+  .mode-badge { font-size: .6rem; letter-spacing: .05em; padding: 5px 6px; }
+  .instrument-bar { gap: 16px; }
+  .route-disclosure { border-left: 0; margin-left: 0; padding-left: 0; }
+  .timeframe-group { order: 4; width: 100%; }
+  .timeframe-group button { flex: 1; }
+  .chart-frame, .chart-canvas { height: 350px; min-height: 350px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
+@media (forced-colors: active) {
+  .mode-badge, .instrument-result, .control-group, .secondary-button, .chart-workspace { border: 1px solid ButtonText; }
+  .series-legend i, .status-dot { forced-color-adjust: none; }
+}

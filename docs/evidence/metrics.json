@@ -1,0 +1,61 @@
+{
+  "code_lines": 31675,
+  "definitions": {
+    "code_lines": "Physical lines in scoped UTF-8 source and tests, including blank and comment lines and a final unterminated line.",
+    "docs_words": "Whitespace-separated tokens in the scoped UTF-8 Markdown, including Markdown syntax and code blocks.",
+    "fe_units": "Passing Vitest cases in npm test --prefix frontend (unit run only; excludes skipped/todo and browser runs).",
+    "py_collected": "Testcase outcomes in the successful backend/tests + scripts/tests pytest JUnit run, excluding module-level collection skips (not collected tests).",
+    "py_passed": "Collected pytest cases without a skip outcome in that successful run.",
+    "py_skipped": "Collected pytest cases reported as skipped by JUnit, including expected failures reported as skips."
+  },
+  "docs_words": 27875,
+  "fe_units": 113,
+  "provenance": {
+    "basis": "Current working-tree files and test runs, not a staged or committed checkout. HEAD and Git dirtiness (excluding .local) are recorded before running tests or writing outputs. File counts use tracked and unignored untracked paths, excluding ignored paths and absent working-tree files.",
+    "dirty": true,
+    "head": "fc8821f5238d259c789823e54666a48a00e42cee"
+  },
+  "py_collected": 832,
+  "py_passed": 831,
+  "py_skipped": 1,
+  "scopes": {
+    "code_lines": {
+      "directories": [
+        "backend/src",
+        "backend/tests",
+        "frontend/src",
+        "frontend/demo",
+        "frontend/e2e",
+        "scripts"
+      ],
+      "exclude": [
+        "frontend/src/api/schema.ts"
+      ],
+      "suffixes": [
+        ".py",
+        ".ts",
+        ".tsx",
+        ".js",
+        ".jsx",
+        ".mjs",
+        ".cjs",
+        ".css",
+        ".html",
+        ".ps1"
+      ]
+    },
+    "docs_words": {
+      "directory": "docs",
+      "exclude": [
+        "docs/_work",
+        "docs/superpowers"
+      ],
+      "root_files": [
+        "README.md",
+        "PRODUCT.md",
+        "SECURITY.md"
+      ],
+      "suffix": ".md"
+    }
+  }
+}

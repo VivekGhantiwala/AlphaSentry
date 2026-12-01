@@ -1,0 +1,104 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Backend quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e "./backend[dev]"
+      - run: python -c "import httpx, feedparser; print('deps ok')"
+      - run: python -m ruff check --config backend/pyproject.toml backend/src backend/tests scripts
+      - run: python -m ruff format --check --config backend/pyproject.toml backend/src backend/tests scripts
+      # mypy checks the typed curl_cffi transport from the optional profile.
+      - run: python -m pip install -e "./backend[intelligence]"
+      - run: python -m mypy --config-file backend/pyproject.toml backend/src/alphasentry
+      - name: Run offline backend tests and enforce coverage
+        env:
+          ALPHASENTRY_MARKET_SOURCE: files
+          ALPHASENTRY_STATE_DIR: ${{ runner.temp }}/alphasentry-state
+          ALPHASENTRY_INTELLIGENCE_STATE_DIR: ${{ runner.temp }}/alphasentry-intelligence
+        run: |
+          python -m pytest backend/tests --cov=alphasentry --cov-report=term-missing --cov-report=json
+          python scripts/check_coverage_floor.py coverage.json
+
+  frontend:
+    name: Frontend tests and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --prefix frontend
+      - run: npm run test:coverage --prefix frontend
+      - run: npm run build --prefix frontend
+
+  demo:
+    name: Offline demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # The README drift test collects backend and script tests with the full offline profile.
+      - run: python -m pip install -e "./backend[dev,intelligence,report]"
+      - run: npm ci --prefix frontend
+      - run: ./frontend/node_modules/.bin/playwright install --with-deps chromium
+      - run: python -m pytest scripts/tests -q
+      - run: |
+          PYTHONPATH=backend/src python -m scripts.demo_harness --state-dir "$RUNNER_TEMP/alphasentry-demo" &
+          api_pid=$!
+          ALPHASENTRY_DEMO_API_PORT=8000 npm run demo:dev --prefix frontend &
+          web_pid=$!
+          trap 'kill $api_pid $web_pid' EXIT
+          for url in http://127.0.0.1:8000/api/health http://127.0.0.1:4175/demo.html; do
+            for attempt in {1..60}; do curl --fail --silent "$url" >/dev/null && break; sleep 0.5; done
+            curl --fail --silent "$url" >/dev/null
+          done
+          npm run demo:e2e --prefix frontend
+
+  e2e:
+    name: Chromium E2E
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --prefix frontend
+      - run: ./frontend/node_modules/.bin/playwright install --with-deps chromium
+      - run: npm run test:e2e --prefix frontend -- --grep-invert @visual

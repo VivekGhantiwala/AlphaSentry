@@ -1,0 +1,26 @@
+.research-panel { padding: 24px 20px; }
+.session-readout { margin-bottom: 28px; border-bottom: 1px solid var(--line); padding-bottom: 22px; }
+.session-readout header { display: flex; align-items: center; justify-content: space-between; border: 0; }
+.research-panel h2 { font-size: .95rem; }
+.readout-tag { font: .56rem var(--mono); color: var(--muted); letter-spacing: .04em; }
+.readout-range > span { font-size: .69rem; color: var(--muted); }
+.readout-range strong { display: block; font: .89rem var(--mono); margin: 9px 0 12px; }
+.readout-range strong span { color: var(--faint); }
+.readout-range meter { width: 100%; height: 7px; display: block; appearance: none; background: var(--line); border-radius: 2px; border: 0; }
+.readout-range meter::-webkit-meter-bar { background: var(--line); border: 0; border-radius: 2px; }
+.readout-range meter::-webkit-meter-optimum-value { background: var(--blue); border-radius: 2px; }
+.readout-range meter::-moz-meter-bar { background: var(--blue); }
+.readout-range > div { display: flex; justify-content: space-between; color: var(--muted); font-size: .59rem; margin-top: 6px; }
+.readout-stats { margin: 20px 0 0; display: grid; gap: 12px; }
+.readout-stats div { display: flex; align-items: baseline; justify-content: space-between; }
+.readout-stats dt { color: var(--muted); font-size: .72rem; }
+.readout-stats dd { font: .78rem var(--mono); margin: 0; }
+.session-readout p { font-size: .66rem; color: var(--muted); line-height: 1.7; margin: 18px 0 0; }
+.date-grid div { gap: 8px; }
+.date-grid input { width: 126px; min-width: 0; font-size: .7rem; }
+.research-result { min-height: 120px; background: transparent; border-color: var(--line); padding: 14px; }
+.provenance-grid div { background: transparent; border-bottom: 1px solid var(--line); grid-template-columns: 70px minmax(0, 1fr); padding: 10px 0; align-items: baseline; }
+.provenance-grid dd { font-size: .65rem; }
+.evidence-availability { gap: 12px; }
+.evidence-availability div { border-width: 1px; }
+.evidence-availability p { font-size: .68rem; }

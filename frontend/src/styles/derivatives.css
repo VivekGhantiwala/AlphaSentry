@@ -1,0 +1,11 @@
+.options-lab { margin-top: 0; padding: 20px; border-radius: 5px; }
+.options-heading h2 { font: 600 1.25rem var(--display); }
+.options-heading > .mode-badge { font-size: .56rem; white-space: normal; text-align: right; }
+.option-inputs { grid-template-columns: 1fr .65fr .65fr 1fr 1fr; }
+.option-inputs input, .option-inputs select { min-height: 38px; font-size: .73rem; }
+.options-lab .limitation-copy { font-size: .68rem; line-height: 1.7; }
+.option-chain { max-height: 290px; }
+.option-chain tbody tr:hover { background: var(--recess); }
+.strategy-panel .section-heading h3 { font-size: .84rem; }
+.section-heading h3 small { font-size: .65rem; margin-left: 8px; color: var(--muted); font-weight: 400; }
+#chart-panel, #options-panel, #research-panel { scroll-margin-top: 80px; }

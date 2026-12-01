@@ -1,0 +1,283 @@
+{
+  "sha": "e17872d85e5b793ef6516471d163e7a06733b4e3",
+  "working_tree_dirty": true,
+  "basis": "Local working tree at start; excludes ignored paths, .local and the report itself. Not hosted CI or owner sign-off.",
+  "platform": "win32",
+  "started_utc": "2026-11-27T15:04:13.674775+00:00",
+  "status": "passed",
+  "tool_versions": {
+    "python": "3.11.9",
+    "pytest": "9.0.3",
+    "pytest-cov": "7.1.0",
+    "ruff": "0.17.6",
+    "mypy": "2.4.1",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.7.1",
+    "fastapi": "0.162.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "node": "v22.14.0",
+    "npm": "10.9.2",
+    "git": "git version 2.52.0.windows.1",
+    "vitest": "5.0.5",
+    "vite": "8.3.5",
+    "typescript": "5.9.3",
+    "@playwright/test": "1.64.1",
+    "powershell": "5.1.26100.10068"
+  },
+  "log_directory": "docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589",
+  "gates": [
+    {
+      "name": "documents",
+      "argv": [
+        "python",
+        "-m",
+        "scripts.verify_evidence",
+        "--docs"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "d5dfbb68b91d54e46a3a620222451a30057b77375dae77777508c0657ff61b02"
+    },
+    {
+      "name": "preflight",
+      "argv": [
+        "python",
+        "-m",
+        "scripts.verify_evidence",
+        "--preflight"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "595884cbcb9dcddb35ab68ad1f12d8e7b703ba046db35f20cc9c67c2ce161d52"
+    },
+    {
+      "name": "dependencies",
+      "argv": [
+        "python",
+        "-c",
+        "import httpx, httpx2, feedparser, nse, yfinance, curl_cffi, PIL, matplotlib; print('full offline profile available')"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "987859e2313c708ec8077b5b6fd90e61e53f3bd237049b778d650624de574309"
+    },
+    {
+      "name": "lint",
+      "argv": [
+        "python",
+        "-m",
+        "ruff",
+        "check",
+        "--config",
+        "backend/pyproject.toml",
+        "backend/src",
+        "backend/tests",
+        "scripts"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "name": "format",
+      "argv": [
+        "python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "--config",
+        "backend/pyproject.toml",
+        "backend/src",
+        "backend/tests",
+        "scripts"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "ea2969fd741733e33c490fb6696583f5d6e29e16cae5e536952236a31cf615b1"
+    },
+    {
+      "name": "types",
+      "argv": [
+        "python",
+        "-m",
+        "mypy",
+        "--config-file",
+        "backend/pyproject.toml",
+        "backend/src/alphasentry"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "653c24af21ad3bc4a8cf9a6ba237261490a6dc0b9703ef71eef912330b8ca539"
+    },
+    {
+      "name": "backend",
+      "argv": [
+        "python",
+        "-m",
+        "pytest",
+        "backend/tests",
+        "-q",
+        "-rs",
+        "--cov=alphasentry",
+        "--cov-report=term",
+        "--cov-report=json:docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/coverage.json",
+        "--junitxml=docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/backend.xml"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "c7b4e57824efc19d115b1088769992361adb38d99ba4057de5a8cafc98ec1c14"
+    },
+    {
+      "name": "coverage-floor",
+      "argv": [
+        "python",
+        "scripts/check_coverage_floor.py",
+        "docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/coverage.json"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "881f2ea348f3254d9ebba0c66b5aeb986caa530d5d6cf314b17a70096df79d5c"
+    },
+    {
+      "name": "scripts",
+      "argv": [
+        "python",
+        "-m",
+        "pytest",
+        "scripts/tests",
+        "-q",
+        "--junitxml=docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/scripts.xml"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "1012e487fa8a3a35ea02a535adeca59f4fffb8d5b0ec75b5a8fb048cc436fc09"
+    },
+    {
+      "name": "evaluation",
+      "argv": [
+        "python",
+        "-m",
+        "scripts.verify_evidence",
+        "--evaluation"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "0ea4992e1a4ac1a19d192ea8cad97e0b62e25c4e173a32612693a8f35094cabd"
+    },
+    {
+      "name": "api-types",
+      "argv": [
+        "node",
+        "frontend/node_modules/openapi-typescript/bin/cli.js",
+        "backend/openapi.json",
+        "-o",
+        "docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/schema.ts"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "81b8cb19913b8d0fca739106b6a5e9ff1ccc3ae2e6b0bea122088a9b04a3893d"
+    },
+    {
+      "name": "api-types-match",
+      "argv": [
+        "python",
+        "-c",
+        "import sys; from pathlib import Path as P; read = lambda p: P(p).read_text(encoding='utf-8'); sys.exit(read(sys.argv[1]) != read('frontend/src/api/schema.ts'))",
+        "docs/_work/verification/51dfcdfcda234f8b982e03c5a7d8c589/schema.ts"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "frontend-units",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "test:coverage",
+        "--prefix",
+        "frontend"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "20b096b12be85f341f4ef5b0c6c5358e4d841e2dc07f820f0037f9044c8084d8"
+    },
+    {
+      "name": "production-build",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "build",
+        "--prefix",
+        "frontend"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "4fdc26db51614f76211d535d6e4d699e057ae50c1c9984ddcb0e0f409c8e0e91"
+    },
+    {
+      "name": "demo-build",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "demo:build",
+        "--prefix",
+        "frontend"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "35483a2525bad1b8c7cc72c84d51d00fc578c0fbc551ce0c6c0dac646127aff9"
+    },
+    {
+      "name": "chromium",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "test:e2e",
+        "--prefix",
+        "frontend",
+        "--",
+        "--grep-invert",
+        "@visual",
+        "--workers=1"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "5c0721a19a50f11b1027de90dfbed31354b6bb76e54336672b4f4f8b7d8edcb9"
+    },
+    {
+      "name": "demo-journey",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "test:demo"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "d0308d680afdbbe6e72937715814c1d565f96aefb1c7a4a0266be3ed026c46cd"
+    },
+    {
+      "name": "visual",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "test:e2e",
+        "--prefix",
+        "frontend",
+        "--",
+        "--config",
+        "playwright.visual.config.ts",
+        "--grep",
+        "@visual",
+        "--update-snapshots=none"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "log_sha256": "654c5ca5006a660d88390bbf98ffa66b8aee94f3a08005089f6c6d8cac421666"
+    }
+  ],
+  "finished_utc": "2026-11-27T15:09:39.965524+00:00"
+}

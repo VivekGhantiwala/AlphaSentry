@@ -1,0 +1,17 @@
+import {useEffect,useRef,useState} from 'react';
+import {captureCloses,previewCapture,readJournal,type CapturePreview,type JournalReview} from '../../api/client';
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+export function CloseCapture({reload}:{reload:()=>void}){
+  const [asOf,setDate]=useState(today),[preview,setPreview]=useState<CapturePreview>(),[busy,setBusy]=useState(false),[note,setNote]=useState('');
+  const ctrl=useRef<AbortController|null>(null);useEffect(()=>()=>ctrl.current?.abort(),[]);
+  async function run(confirm:boolean){if(ctrl.current || !asOf || (confirm && !preview))return;const c=new AbortController();ctrl.current=c;setBusy(true);setNote('');
+    try{if(confirm && preview){const r=await captureCloses(asOf,preview.preview_id,c.signal);if(c.signal.aborted)return;setPreview(undefined);setNote(`${r.received} dated observations; ${r.ranked} comparable pairs, ${r.unranked} not ranked. ${r.skipped_legs} out-of-window or unusable quote legs.`);if(r.ranked)reload();}
+      else{const p=await previewCapture(asOf,c.signal);if(!c.signal.aborted)setPreview(p);}}
+    catch(e){if(!c.signal.aborted){setPreview(undefined);setNote(e instanceof Error?e.message:'Capture unavailable.');}}finally{if(!c.signal.aborted){ctrl.current=null;setBusy(false);}}}
+  return <details className="cash-coverage"><summary>Capture closes</summary><p>Preview reads local configuration only. Capture requires permitted dated membership and private retention rights.</p><label>Review cutoff <input type="date" value={asOf} max={today()} disabled={busy} onChange={e=>{setDate(e.target.value);setPreview(undefined);setNote('');}}/></label> <button disabled={busy || !asOf} onClick={()=>void run(false)}>Preview capture</button>
+    {preview && <p>{preview.previous_session} → {preview.session} · {preview.mapped} / {preview.members} mapped · at most {preview.max_requests} quote requests. Saves normalized close, volume, timestamps and provenance privately; no raw responses. <button disabled={busy} onClick={()=>void run(true)}>Confirm capture</button></p>}{note && <p role="status">{note}</p>}</details>;
+}
+export function JournalRow({symbol,session,snapshotId}:{symbol:string;session:string;snapshotId:string}){
+  const [value,setValue]=useState<JournalReview>(),[error,setError]=useState('');useEffect(()=>{const c=new AbortController();readJournal(symbol,session,snapshotId,c.signal).then(v=>{if(!c.signal.aborted && v.symbol===symbol && v.session===session)setValue(v);}).catch(e=>{if(!c.signal.aborted)setError(e instanceof Error?e.message:'Journal unavailable.');});return()=>c.abort();},[symbol,session,snapshotId]);
+  return <section aria-label="Saved forecast review"><h2>{symbol} · {session}</h2>{error?<p role="status">{error}</p>:value?<><p>{value.context}</p><p>Prior forecast: <b>{value.status.replaceAll('_',' ')}</b>{value.issued_at && ` · issued ${value.issued_at} · model ${value.model_id}`}{value.probability!=null && ` · issued up probability ${(100*value.probability).toFixed(1)}%`}</p>{value.net_return!=null && <p>Next open to close, after frozen costs: {(100*value.net_return).toFixed(2)}%.</p>}<p>{value.forward_scored} forward-scored of {value.opportunities} distinct, matching journal opportunities through this session. This is coverage, not accuracy. Ranking uses close-to-close; reviewing never trains a model.</p></>:<p>Reading local evidence…</p>}</section>;
+}

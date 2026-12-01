@@ -1,0 +1,4621 @@
+{
+  "configuration": {
+    "cost_bps_per_side": 10.0,
+    "feature_version": "daily-v1",
+    "model_kind": "logistic",
+    "purge_sessions": 1,
+    "slippage_bps_per_side": 5.0,
+    "test_sessions": 20,
+    "top_k": 1,
+    "train_sessions": 120,
+    "validation_sessions": 40
+  },
+  "cost_sensitivity": [
+    {
+      "cost_bps_per_side": 0,
+      "executed_trades": 100,
+      "gross_return": 0.12555625208669596,
+      "maximum_drawdown": -0.21485834280043703,
+      "mean_session_net_return": 0.00029584027681552104,
+      "net_return": 0.018503526705309303,
+      "round_trip_bps": 10.0,
+      "round_trip_cost_return": 0.001,
+      "selection_sha256": "602179e567c5fc3ec2ab4f474a3f5c0b2c730c0f390e652e9cac08257f49fd8d",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "model"
+    },
+    {
+      "cost_bps_per_side": 5,
+      "executed_trades": 100,
+      "gross_return": 0.12555625208669596,
+      "maximum_drawdown": -0.24885776937404303,
+      "mean_session_net_return": -0.0007041597231844794,
+      "net_return": -0.07845947853927915,
+      "round_trip_bps": 20.0,
+      "round_trip_cost_return": 0.002,
+      "selection_sha256": "602179e567c5fc3ec2ab4f474a3f5c0b2c730c0f390e652e9cac08257f49fd8d",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "model"
+    },
+    {
+      "cost_bps_per_side": 10,
+      "executed_trades": 100,
+      "gross_return": 0.12555625208669596,
+      "maximum_drawdown": -0.28141694465769185,
+      "mean_session_net_return": -0.0017041597231844782,
+      "net_return": -0.16627501651454335,
+      "round_trip_bps": 30.0,
+      "round_trip_cost_return": 0.003,
+      "selection_sha256": "602179e567c5fc3ec2ab4f474a3f5c0b2c730c0f390e652e9cac08257f49fd8d",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "model"
+    },
+    {
+      "cost_bps_per_side": 20,
+      "executed_trades": 100,
+      "gross_return": 0.12555625208669596,
+      "maximum_drawdown": -0.35552304406871815,
+      "mean_session_net_return": -0.003704159723184479,
+      "net_return": -0.3178047917375908,
+      "round_trip_bps": 50.0,
+      "round_trip_cost_return": 0.005,
+      "selection_sha256": "602179e567c5fc3ec2ab4f474a3f5c0b2c730c0f390e652e9cac08257f49fd8d",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "model"
+    },
+    {
+      "cost_bps_per_side": 0,
+      "executed_trades": 100,
+      "gross_return": 0.06799000258117904,
+      "maximum_drawdown": -0.19210258209509112,
+      "mean_session_net_return": -0.00020815052358243323,
+      "net_return": -0.033640361721615775,
+      "round_trip_bps": 10.0,
+      "round_trip_cost_return": 0.001,
+      "selection_sha256": "35c1008dc1126d258a3aac432d385b70221ed1911e2490a5e672c4d68307e24b",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "prior_return"
+    },
+    {
+      "cost_bps_per_side": 5,
+      "executed_trades": 100,
+      "gross_return": 0.06799000258117904,
+      "maximum_drawdown": -0.23092414539341855,
+      "mean_session_net_return": -0.0012081505235824338,
+      "net_return": -0.1256870815499972,
+      "round_trip_bps": 20.0,
+      "round_trip_cost_return": 0.002,
+      "selection_sha256": "35c1008dc1126d258a3aac432d385b70221ed1911e2490a5e672c4d68307e24b",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "prior_return"
+    },
+    {
+      "cost_bps_per_side": 10,
+      "executed_trades": 100,
+      "gross_return": 0.06799000258117904,
+      "maximum_drawdown": -0.26791651209759226,
+      "mean_session_net_return": -0.0022081505235824334,
+      "net_return": -0.20904561426329893,
+      "round_trip_bps": 30.0,
+      "round_trip_cost_return": 0.003,
+      "selection_sha256": "35c1008dc1126d258a3aac432d385b70221ed1911e2490a5e672c4d68307e24b",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "prior_return"
+    },
+    {
+      "cost_bps_per_side": 20,
+      "executed_trades": 100,
+      "gross_return": 0.06799000258117904,
+      "maximum_drawdown": -0.3699476535463312,
+      "mean_session_net_return": -0.004208150523582434,
+      "net_return": -0.35287308124829797,
+      "round_trip_bps": 50.0,
+      "round_trip_cost_return": 0.005,
+      "selection_sha256": "35c1008dc1126d258a3aac432d385b70221ed1911e2490a5e672c4d68307e24b",
+      "skipped_trades": 0,
+      "slippage_bps_per_side": 5.0,
+      "strategy": "prior_return"
+    }
+  ],
+  "coverage": {
+    "calendar": "300 generated weekdays ending 2026-09-30; not an exchange calendar",
+    "end": "2026-09-30",
+    "rows": 900,
+    "sessions": 300,
+    "start": "2025-08-07",
+    "symbols": 3
+  },
+  "data_mode": "synthetic",
+  "deterministic_files": [
+    "evaluation-report.md",
+    "assets/evaluation/evaluation-summary.json",
+    "assets/evaluation/fold-chronology.png",
+    "assets/evaluation/reliability.png",
+    "assets/evaluation/reference-returns.png",
+    "assets/evaluation/cost-drag.png",
+    "assets/evaluation/control-distribution.png"
+  ],
+  "distributions": {
+    "control_baseline_delta": {
+      "count": 20,
+      "interpretation": "Distribution across generated fixtures; not a market confidence interval.",
+      "maximum": 0.12,
+      "mean": 0.0004999999999999921,
+      "median": -0.0050000000000000044,
+      "minimum": -0.09000000000000008,
+      "p2_5": -0.08050000000000004,
+      "p97_5": 0.11524999999999998,
+      "standard_deviation": 0.057808668080688026
+    },
+    "control_reference_return": {
+      "count": 20,
+      "interpretation": "Distribution across generated fixtures; not a market confidence interval.",
+      "maximum": -0.06667624187775933,
+      "mean": -0.24828795231108497,
+      "median": -0.2024594207328287,
+      "minimum": -0.504970503208818,
+      "p2_5": -0.459859163085195,
+      "p97_5": -0.09633324637897675,
+      "standard_deviation": 0.11797893892682143
+    },
+    "production_baseline_delta": {
+      "count": 20,
+      "interpretation": "Distribution across generated fixtures; not a market confidence interval.",
+      "maximum": 0.10999999999999999,
+      "mean": 0.0029999999999999914,
+      "median": 0.009999999999999981,
+      "minimum": -0.09000000000000002,
+      "p2_5": -0.08525000000000002,
+      "p97_5": 0.09574999999999999,
+      "standard_deviation": 0.0575920316125691
+    },
+    "production_reference_return": {
+      "count": 20,
+      "interpretation": "Distribution across generated fixtures; not a market confidence interval.",
+      "maximum": -0.009920425266682575,
+      "mean": -0.24677255143120616,
+      "median": -0.3016270147088453,
+      "minimum": -0.422198883182893,
+      "p2_5": -0.40679639197194667,
+      "p97_5": -0.013981410149255314,
+      "standard_deviation": 0.13401796350301415
+    }
+  },
+  "generator": "alphasentry-demo-v1",
+  "generator_run_count": 20,
+  "generator_seeds": [
+    20261120,
+    20261121,
+    20261122,
+    20261123,
+    20261124,
+    20261125,
+    20261126,
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131,
+    20261132,
+    20261133,
+    20261134,
+    20261135,
+    20261136,
+    20261137,
+    20261138,
+    20261139
+  ],
+  "limitations": [
+    "Independent random walks are software fixtures, not market evidence.",
+    "Weekdays are not a certified exchange calendar.",
+    "Model outputs do not establish predictive skill."
+  ],
+  "nondeterministic_fields": [
+    "elapsed_seconds"
+  ],
+  "nondeterministic_files": [
+    "assets/evaluation/run-metadata.json"
+  ],
+  "parity": {
+    "scope": [
+      "predictions",
+      "folds",
+      "metrics"
+    ],
+    "status": "passed"
+  },
+  "permutation_seeds": [
+    914000,
+    914001,
+    914002,
+    914003,
+    914004,
+    914005,
+    914006,
+    914007,
+    914008,
+    914009,
+    914010,
+    914011,
+    914012,
+    914013,
+    914014,
+    914015,
+    914016,
+    914017,
+    914018,
+    914019
+  ],
+  "planted_signal": false,
+  "possible_leakage_defects": [],
+  "primary_run": {
+    "bars_sha256": "f5a204a307dc9b005d44e9e2f2b0bd71d4301030a9d4314beea52889ad4ed245",
+    "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+    "experiment_id": "7616aa2a2cff9f16",
+    "generator_seed": 20261120,
+    "manifest_hashes": {
+      "data_sha256": "f5a204a307dc9b005d44e9e2f2b0bd71d4301030a9d4314beea52889ad4ed245",
+      "model_sha256": "4649cac965011d9da06fc4f2504f5ab61b8a25e2eba2e4ddae4d62f398fa131c",
+      "split_sha256": "a3afc4b225e0be53418bf1df1aa8328baa2fc6649b89fef5de3b4e5026f89042"
+    },
+    "metrics": {
+      "baseline_delta_precision_at_k": 0.0,
+      "brier_score": 0.24937026988321018,
+      "executed_trades": 100,
+      "fold_statuses": [
+        {
+          "calibration": "sigmoid fitted on chronological validation",
+          "fold": 0,
+          "model": "available"
+        },
+        {
+          "calibration": "sigmoid fitted on chronological validation",
+          "fold": 1,
+          "model": "available"
+        },
+        {
+          "calibration": "sigmoid fitted on chronological validation",
+          "fold": 2,
+          "model": "available"
+        },
+        {
+          "calibration": "sigmoid fitted on chronological validation",
+          "fold": 3,
+          "model": "available"
+        },
+        {
+          "calibration": "sigmoid fitted on chronological validation",
+          "fold": 4,
+          "model": "available"
+        }
+      ],
+      "gross_return": 0.12555625208669596,
+      "maximum_drawdown": -0.28141694465769185,
+      "net_return": -0.16627501651454335,
+      "pr_auc": 0.4341868228580781,
+      "pr_auc_status": "available",
+      "precision_at_k": 0.48,
+      "prediction_count": 300,
+      "prior_return_precision_at_k": 0.48,
+      "sample_count": 300,
+      "skipped_trades": 0,
+      "status": "complete",
+      "unavailable_label_count": 0,
+      "uncertainty": {
+        "method": "not estimated",
+        "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+      }
+    }
+  },
+  "runs": [
+    {
+      "bars_sha256": "f5a204a307dc9b005d44e9e2f2b0bd71d4301030a9d4314beea52889ad4ed245",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.07,
+        "brier_score": 0.24951830369686112,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.06885943559035002,
+        "maximum_drawdown": -0.2084020665544828,
+        "net_return": -0.2084020665544828,
+        "pr_auc": 0.4353575945656897,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.41,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.48,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "7616aa2a2cff9f16",
+      "generator_seed": 20261120,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 180,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 162,
+          "positive_before": 162
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 214,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 191,
+          "positive_before": 191
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 60,
+          "positive_before": 60
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 248,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 219,
+          "positive_before": 219
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 278,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 252,
+          "positive_before": 252
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 298,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 274,
+          "positive_before": 274
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        }
+      ],
+      "permutation_seed": 914000,
+      "production": {
+        "baseline_delta_precision_at_k": 0.0,
+        "brier_score": 0.24937026988321018,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.12555625208669596,
+        "maximum_drawdown": -0.28141694465769185,
+        "net_return": -0.16627501651454335,
+        "pr_auc": 0.4341868228580781,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.48,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.48,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "d156cde565995a0caf35c378e4fa9e4455a73de0a4de17f52c15c9ed2b762b6c",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.040000000000000036,
+        "brier_score": 0.2517512494766901,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.09484038948455664,
+        "maximum_drawdown": -0.2102970401854004,
+        "net_return": -0.18908566731041176,
+        "pr_auc": 0.46594159386614065,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.54,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.5,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "8e69a509c02773db",
+      "generator_seed": 20261121,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 188,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 160,
+          "positive_before": 160
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 48,
+          "positive_before": 48
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 192,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 184,
+          "positive_before": 184
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 68,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 236,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 206,
+          "positive_before": 206
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 252,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 233,
+          "positive_before": 233
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 292,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 262,
+          "positive_before": 262
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        }
+      ],
+      "permutation_seed": 914001,
+      "production": {
+        "baseline_delta_precision_at_k": -0.08000000000000002,
+        "brier_score": 0.25248418790961485,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.10824564855204133,
+        "maximum_drawdown": -0.3399210215145516,
+        "net_return": -0.3399210215145516,
+        "pr_auc": 0.4696032321389293,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.5,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "4d9cbd8508745ce204b8e3c2ce19e18ede559d9f859ed4c5de79c095cc88c471",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.10999999999999999,
+        "brier_score": 0.2463678411913237,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.259584150527741,
+        "maximum_drawdown": -0.14618410930779568,
+        "net_return": -0.06667624187775933,
+        "pr_auc": 0.40102531525925,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.49,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.38,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "62c12679d995308d",
+      "generator_seed": 20261122,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 178,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 165,
+          "positive_before": 165
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 216,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 193,
+          "positive_before": 193
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 48,
+          "positive_before": 48
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 232,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 217,
+          "positive_before": 217
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 274,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 240,
+          "positive_before": 240
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 46,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 306,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 268,
+          "positive_before": 268
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 48,
+          "positive_before": 48
+        }
+      ],
+      "permutation_seed": 914002,
+      "production": {
+        "baseline_delta_precision_at_k": 0.10999999999999999,
+        "brier_score": 0.2463905391518141,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.3359456301754633,
+        "maximum_drawdown": -0.11146363529762027,
+        "net_return": -0.009920425266682575,
+        "pr_auc": 0.39224295601006737,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.49,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.38,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "b9227b22c5a69aec78497beff2a0678b13c66a8c6bc61df6e1207da8e9e49892",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.08000000000000002,
+        "brier_score": 0.25011358322655214,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.17236074939052193,
+        "maximum_drawdown": -0.22602872299137533,
+        "net_return": -0.13150275468739492,
+        "pr_auc": 0.4654149664508914,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.51,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.43,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "5b55431e78517083",
+      "generator_seed": 20261123,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 166,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 159,
+          "positive_before": 159
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 200,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 189,
+          "positive_before": 189
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 46,
+          "positive_before": 46
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 220,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 213,
+          "positive_before": 213
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 268,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 234,
+          "positive_before": 234
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 294,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 264,
+          "positive_before": 264
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 48,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        }
+      ],
+      "permutation_seed": 914003,
+      "production": {
+        "baseline_delta_precision_at_k": 0.030000000000000027,
+        "brier_score": 0.2507862057175063,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.0669903122315425,
+        "maximum_drawdown": -0.27460587223798194,
+        "net_return": -0.20978372676335832,
+        "pr_auc": 0.48974365519832597,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.46,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.43,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "1cf10c38ab254d511848c512c9657d78fed2ff5a98c98a4be8bc2e0eb861592e",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.030000000000000027,
+        "brier_score": 0.25201640028588745,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.06599076417945704,
+        "maximum_drawdown": -0.3476977224158383,
+        "net_return": -0.3085453418498669,
+        "pr_auc": 0.4550387398195959,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.45,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "0bd43fd5d107f56d",
+      "generator_seed": 20261124,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 190,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 165,
+          "positive_before": 165
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 42,
+          "positive_before": 42
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 214,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 183,
+          "positive_before": 183
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 218,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 206,
+          "positive_before": 206
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 57,
+          "positive_before": 57
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 260,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 230,
+          "positive_before": 230
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 60,
+          "positive_before": 60
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 284,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 263,
+          "positive_before": 263
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 57,
+          "positive_before": 57
+        }
+      ],
+      "permutation_seed": 914004,
+      "production": {
+        "baseline_delta_precision_at_k": 0.019999999999999962,
+        "brier_score": 0.2518313478219491,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.0540262081194991,
+        "maximum_drawdown": -0.24100761361352718,
+        "net_return": -0.21941327644860398,
+        "pr_auc": 0.4522363536788089,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.47,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.45,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "f1da4a861804db43ed0b072e4eba2038b5527f5732e5a3514c7d41fe818549ba",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.06,
+        "brier_score": 0.24528212683156966,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.11590182562262497,
+        "maximum_drawdown": -0.23412769471850903,
+        "net_return": -0.17344840472591194,
+        "pr_auc": 0.45185753615102764,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.52,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "3dba5d42be55fe2c",
+      "generator_seed": 20261125,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 168,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 166,
+          "positive_before": 166
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 214,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 192,
+          "positive_before": 192
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 242,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 219,
+          "positive_before": 219
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 272,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 246,
+          "positive_before": 246
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 290,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 269,
+          "positive_before": 269
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        }
+      ],
+      "permutation_seed": 914005,
+      "production": {
+        "baseline_delta_precision_at_k": -0.030000000000000027,
+        "brier_score": 0.24557093287638465,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.073214599256201,
+        "maximum_drawdown": -0.34614178074688307,
+        "net_return": -0.3139115292998268,
+        "pr_auc": 0.43073731061922527,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.43,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "2ce6ed76b71d1ee98440ff97ba35f08bbc348215b896476a88ef9ce60926a9d5",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.12,
+        "brier_score": 0.24726872870626063,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.17557625816575495,
+        "maximum_drawdown": -0.1886630951675321,
+        "net_return": -0.12911204082769057,
+        "pr_auc": 0.4325959390224765,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.51,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.39,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "c81b62fb3dfdea06",
+      "generator_seed": 20261126,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 186,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 164,
+          "positive_before": 164
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 63,
+          "positive_before": 63
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 210,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 196,
+          "positive_before": 196
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 234,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 227,
+          "positive_before": 227
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 260,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 255,
+          "positive_before": 255
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 48,
+          "positive_before": 48
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 320,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 280,
+          "positive_before": 280
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        }
+      ],
+      "permutation_seed": 914006,
+      "production": {
+        "baseline_delta_precision_at_k": 0.0,
+        "brier_score": 0.2471246290313245,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.11577322130432033,
+        "maximum_drawdown": -0.34550932862602257,
+        "net_return": -0.34550932862602257,
+        "pr_auc": 0.439816830114466,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.39,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.39,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "2f74d484621d512b327dc17b67ac9d304718dde12c57c5486f0ec094da0431a1",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.06,
+        "brier_score": 0.24765296658804573,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.19591742337466034,
+        "maximum_drawdown": -0.4050038883342738,
+        "net_return": -0.4050038883342738,
+        "pr_auc": 0.4119650074334328,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.38,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.44,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "178789b7c16638c0",
+      "generator_seed": 20261127,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 176,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 159,
+          "positive_before": 159
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 62,
+          "positive_before": 62
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 216,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 190,
+          "positive_before": 190
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 258,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 220,
+          "positive_before": 220
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 292,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 245,
+          "positive_before": 245
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 306,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 276,
+          "positive_before": 276
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        }
+      ],
+      "permutation_seed": 914007,
+      "production": {
+        "baseline_delta_precision_at_k": -0.020000000000000018,
+        "brier_score": 0.2475320197526501,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.17540189542091633,
+        "maximum_drawdown": -0.4034097657753972,
+        "net_return": -0.38977258589669017,
+        "pr_auc": 0.4393011500189995,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.44,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "861831ac75e170e88ed12099a2e79fa9522c08f68196f5320e52d83a10ce0595",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.009999999999999953,
+        "brier_score": 0.2508198017269855,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.010784803907669671,
+        "maximum_drawdown": -0.2912319953368071,
+        "net_return": -0.25153137640990053,
+        "pr_auc": 0.4156375098781304,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.47,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "d0303a02011fdbfe",
+      "generator_seed": 20261128,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 162,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 156,
+          "positive_before": 156
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 68,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 208,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 187,
+          "positive_before": 187
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 44,
+          "positive_before": 44
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 260,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 211,
+          "positive_before": 211
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 264,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 229,
+          "positive_before": 229
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 282,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 260,
+          "positive_before": 260
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        }
+      ],
+      "permutation_seed": 914008,
+      "production": {
+        "baseline_delta_precision_at_k": -0.050000000000000044,
+        "brier_score": 0.2519506182145266,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.21908927834068992,
+        "maximum_drawdown": -0.43146232849646493,
+        "net_return": -0.422198883182893,
+        "pr_auc": 0.39321030976396043,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.41,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "c193b924350af9ce3711b5e523a8938e9f831ca15f6ce34fa69a4148254c9273",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.0,
+        "brier_score": 0.2507886835722422,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.14275738259897852,
+        "maximum_drawdown": -0.2123805185394667,
+        "net_return": -0.15349619513461987,
+        "pr_auc": 0.42107322314179674,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.42,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "2c4805c30429ddc5",
+      "generator_seed": 20261129,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 188,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 183,
+          "positive_before": 183
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 194,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 209,
+          "positive_before": 209
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 66,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 57,
+          "positive_before": 57
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 222,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 239,
+          "positive_before": 239
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 66,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 260,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 267,
+          "positive_before": 267
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 70,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 61,
+          "positive_before": 61
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 306,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 297,
+          "positive_before": 297
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 61,
+          "positive_before": 61
+        }
+      ],
+      "permutation_seed": 914009,
+      "production": {
+        "baseline_delta_precision_at_k": -0.07999999999999996,
+        "brier_score": 0.25093065742456144,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.02499197671551945,
+        "maximum_drawdown": -0.29135723426242777,
+        "net_return": -0.27809637992044234,
+        "pr_auc": 0.42538233019019456,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.34,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.42,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "fabe17c577bf019bf5a032c48318e06ecb032d14b9721b76a4df1ebc0904a385",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.010000000000000009,
+        "brier_score": 0.2492319879059827,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.18507126017925013,
+        "maximum_drawdown": -0.41829157035528197,
+        "net_return": -0.39694908504422755,
+        "pr_auc": 0.43868700345230005,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.38,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.39,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "a6baf3de3bcc6c23",
+      "generator_seed": 20261130,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 196,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 173,
+          "positive_before": 173
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 210,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 202,
+          "positive_before": 202
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 236,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 230,
+          "positive_before": 230
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 42,
+          "positive_before": 42
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 294,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 253,
+          "positive_before": 253
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 46,
+          "positive_before": 46
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 284,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 272,
+          "positive_before": 272
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 59,
+          "positive_before": 59
+        }
+      ],
+      "permutation_seed": 914010,
+      "production": {
+        "baseline_delta_precision_at_k": 0.06,
+        "brier_score": 0.24972085123528917,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.07805396274424226,
+        "maximum_drawdown": -0.3913475285882295,
+        "net_return": -0.31750618156160526,
+        "pr_auc": 0.43859238739958384,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.45,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.39,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "cae81fdeba77d95200b6fc7dc1af87d2196f3aad756f545a303e52f4512a12b2",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.06,
+        "brier_score": 0.25414420919944036,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.006275093649036778,
+        "maximum_drawdown": -0.3085166059229868,
+        "net_return": -0.25487687151702687,
+        "pr_auc": 0.4614304856548921,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.4,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "613737e30bfb8914",
+      "generator_seed": 20261131,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 184,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 155,
+          "positive_before": 155
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 72,
+          "positive_before": 72
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 198,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 200,
+          "positive_before": 200
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 258,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 226,
+          "positive_before": 226
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 68,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 264,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 259,
+          "positive_before": 259
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 312,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 285,
+          "positive_before": 285
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 47,
+          "positive_before": 47
+        }
+      ],
+      "permutation_seed": 914011,
+      "production": {
+        "baseline_delta_precision_at_k": -0.09000000000000002,
+        "brier_score": 0.2548206337194399,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.11438925026568558,
+        "maximum_drawdown": -0.40593315055275925,
+        "net_return": -0.34447957144038244,
+        "pr_auc": 0.4588739885666873,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.37,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "37b0d2c37e39f65dd27aa22631892af656b48b2809b3b4f09a6afc56be5efbbe",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.010000000000000009,
+        "brier_score": 0.25393175496680737,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.11522935990483063,
+        "maximum_drawdown": -0.20533121897477113,
+        "net_return": -0.17394327733979664,
+        "pr_auc": 0.46515619091914295,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.48,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.47,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "a0ccac0904f70682",
+      "generator_seed": 20261132,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 182,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 156,
+          "positive_before": 156
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 69,
+          "positive_before": 69
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 200,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 193,
+          "positive_before": 193
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 60,
+          "positive_before": 60
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 246,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 225,
+          "positive_before": 225
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 266,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 253,
+          "positive_before": 253
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 302,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 279,
+          "positive_before": 279
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 60,
+          "positive_before": 60
+        }
+      ],
+      "permutation_seed": 914012,
+      "production": {
+        "baseline_delta_precision_at_k": 0.08000000000000007,
+        "brier_score": 0.25466079847510875,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.32444924263320063,
+        "maximum_drawdown": -0.1401967367578847,
+        "net_return": -0.01846986712473042,
+        "pr_auc": 0.4900982978757969,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.55,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.47,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "d976a8f18ccc204d0fa9babaa7737ac5c5d57ae59de848b365cf69d8af51751a",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.030000000000000027,
+        "brier_score": 0.25078245496165474,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.20265597237821986,
+        "maximum_drawdown": -0.4110913984775063,
+        "net_return": -0.40999926084329585,
+        "pr_auc": 0.4199947226545605,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.37,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.4,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "14996edebd6abe88",
+      "generator_seed": 20261133,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 190,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 150,
+          "positive_before": 150
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 59,
+          "positive_before": 59
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 220,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 178,
+          "positive_before": 178
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 238,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 209,
+          "positive_before": 209
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 48,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 254,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 234,
+          "positive_before": 234
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 288,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 262,
+          "positive_before": 262
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 46,
+          "positive_before": 46
+        }
+      ],
+      "permutation_seed": 914013,
+      "production": {
+        "baseline_delta_precision_at_k": 0.019999999999999962,
+        "brier_score": 0.25068677127846106,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.12835407619713146,
+        "maximum_drawdown": -0.3548472462194615,
+        "net_return": -0.3548472462194615,
+        "pr_auc": 0.41955830047630316,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.4,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "7b10c3a9678a4ad18e98eebeedb22f8be0722cbdad3a1b0e28edb868a99d9226",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.02999999999999997,
+        "brier_score": 0.25424485580096484,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.1073118975302283,
+        "maximum_drawdown": -0.23839307826928358,
+        "net_return": -0.1798226298673692,
+        "pr_auc": 0.4664683620989374,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.45,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.48,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "d945d291e7c4752c",
+      "generator_seed": 20261134,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 182,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 163,
+          "positive_before": 163
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 46,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 51,
+          "positive_before": 51
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 210,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 188,
+          "positive_before": 188
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 59,
+          "positive_before": 59
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 258,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 215,
+          "positive_before": 215
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 68,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 64,
+          "positive_before": 64
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 264,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 248,
+          "positive_before": 248
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 68,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 300,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 278,
+          "positive_before": 278
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 66,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        }
+      ],
+      "permutation_seed": 914014,
+      "production": {
+        "baseline_delta_precision_at_k": 0.040000000000000036,
+        "brier_score": 0.2541347009609016,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.32047001813110065,
+        "maximum_drawdown": -0.18754353092802345,
+        "net_return": -0.021430986855013545,
+        "pr_auc": 0.4742266814219661,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.52,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.48,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "e636e8ccfbb96611222e32a2d7cabc1dd671cedad1f9c4a9f9e1b0f5d162f9c3",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.019999999999999962,
+        "brier_score": 0.24821114477538406,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.13436080783798388,
+        "maximum_drawdown": -0.38247165168520647,
+        "net_return": -0.35931169926872353,
+        "pr_auc": 0.46145176690338296,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.42,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.4,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "8afee9a81c598fe9",
+      "generator_seed": 20261135,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 174,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 173,
+          "positive_before": 173
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 72,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 216,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 195,
+          "positive_before": 195
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 224,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 223,
+          "positive_before": 223
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 55,
+          "positive_before": 55
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 292,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 251,
+          "positive_before": 251
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 296,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 279,
+          "positive_before": 279
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 52,
+          "positive_before": 52
+        }
+      ],
+      "permutation_seed": 914015,
+      "production": {
+        "baseline_delta_precision_at_k": 0.06,
+        "brier_score": 0.24854748411424565,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.040130542500551925,
+        "maximum_drawdown": -0.3075603139286017,
+        "net_return": -0.2893425001178638,
+        "pr_auc": 0.4371041369289279,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.46,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.4,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "5bd99101917b9df7d095ce94d5d00a5a6a346c31314b75dec48d777d3ea46d73",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.030000000000000027,
+        "brier_score": 0.25012801191084083,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.08936952103774776,
+        "maximum_drawdown": -0.3276687349391316,
+        "net_return": -0.3259040310980842,
+        "pr_auc": 0.44634883151012794,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.43,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "5b3a203ed8e4226a",
+      "generator_seed": 20261136,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 184,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 180,
+          "positive_before": 180
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 50,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 62,
+          "positive_before": 62
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 224,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 206,
+          "positive_before": 206
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 61,
+          "positive_before": 61
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 254,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 241,
+          "positive_before": 241
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 262,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 267,
+          "positive_before": 267
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 280,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 296,
+          "positive_before": 296
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        }
+      ],
+      "permutation_seed": 914016,
+      "production": {
+        "baseline_delta_precision_at_k": -0.050000000000000044,
+        "brier_score": 0.25003138733318175,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.12400646955556849,
+        "maximum_drawdown": -0.39402800328960086,
+        "net_return": -0.3516169034757227,
+        "pr_auc": 0.47804017779009317,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.41,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.46,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "953d538d64fe07b069eca4f0f4748a2e57cd95fa427e3d8ec0922d545ee64f3a",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.09000000000000008,
+        "brier_score": 0.2505807307931666,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.0848475394309034,
+        "maximum_drawdown": -0.2101010152965186,
+        "net_return": -0.19651677491117459,
+        "pr_auc": 0.5053005412833342,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.47,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.56,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "2a19aec724b681cf",
+      "generator_seed": 20261137,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 170,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 174,
+          "positive_before": 174
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 53,
+          "positive_before": 53
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 210,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 199,
+          "positive_before": 199
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 58,
+          "positive_before": 58
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 226,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 226,
+          "positive_before": 226
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 59,
+          "positive_before": 59
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 284,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 258,
+          "positive_before": 258
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 62,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 59,
+          "positive_before": 59
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 290,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 285,
+          "positive_before": 285
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 56,
+          "positive_before": 56
+        }
+      ],
+      "permutation_seed": 914017,
+      "production": {
+        "baseline_delta_precision_at_k": -0.050000000000000044,
+        "brier_score": 0.25061370458830823,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.23440312082992998,
+        "maximum_drawdown": -0.12209437360175202,
+        "net_return": -0.08538736980630657,
+        "pr_auc": 0.5133280253192993,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.51,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.56,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "1fa424934a1e33d5dbfa145e1a00a18916a5757087c806ab63f1de6d8b7a6f28",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": -0.02999999999999997,
+        "brier_score": 0.23803600189615906,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.33065035774470175,
+        "maximum_drawdown": -0.504970503208818,
+        "net_return": -0.504970503208818,
+        "pr_auc": 0.37305598133075213,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.28,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.31,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "822fd76c9f416dda",
+      "generator_seed": 20261138,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 196,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 154,
+          "positive_before": 154
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 58,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 49,
+          "positive_before": 49
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 196,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 183,
+          "positive_before": 183
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 44,
+          "positive_before": 44
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 240,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 204,
+          "positive_before": 204
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 56,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 45,
+          "positive_before": 45
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 260,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 227,
+          "positive_before": 227
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 50,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 284,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 251,
+          "positive_before": 251
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 60,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        }
+      ],
+      "permutation_seed": 914018,
+      "production": {
+        "baseline_delta_precision_at_k": 0.06,
+        "brier_score": 0.2373094218159619,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": -0.1310326792362957,
+        "maximum_drawdown": -0.37082143684995417,
+        "net_return": -0.35683547498187373,
+        "pr_auc": 0.36331976527765886,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.37,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.31,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    },
+    {
+      "bars_sha256": "ebe2950907d2a9e73c5322d29f7e4c8ddc4846a0c53350f37b6bbe0703bf8e73",
+      "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+      "control": {
+        "baseline_delta_precision_at_k": 0.0,
+        "brier_score": 0.2492915989841276,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.15195635369501148,
+        "maximum_drawdown": -0.18355089307364314,
+        "net_return": -0.14666093541087155,
+        "pr_auc": 0.41175173647505,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.44,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.44,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      },
+      "experiment_id": "d1f98bc154d639dc",
+      "generator_seed": 20261139,
+      "label_audit": [
+        {
+          "available_after": 360,
+          "available_before": 360,
+          "changed": 174,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 169,
+          "positive_before": 169
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 48,
+          "fold": 0,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 50,
+          "positive_before": 50
+        },
+        {
+          "available_after": 420,
+          "available_before": 420,
+          "changed": 202,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 188,
+          "positive_before": 188
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 64,
+          "fold": 1,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 480,
+          "available_before": 480,
+          "changed": 254,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 219,
+          "positive_before": 219
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 52,
+          "fold": 2,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 540,
+          "available_before": 540,
+          "changed": 254,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 240,
+          "positive_before": 240
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 3,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 54,
+          "positive_before": 54
+        },
+        {
+          "available_after": 600,
+          "available_before": 600,
+          "changed": 310,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "train",
+          "positive_after": 272,
+          "positive_before": 272
+        },
+        {
+          "available_after": 120,
+          "available_before": 120,
+          "changed": 54,
+          "fold": 4,
+          "missing_after": 0,
+          "missing_before": 0,
+          "partition": "validation",
+          "positive_after": 44,
+          "positive_before": 44
+        }
+      ],
+      "permutation_seed": 914019,
+      "production": {
+        "baseline_delta_precision_at_k": 0.02999999999999997,
+        "brier_score": 0.24881247108613896,
+        "executed_trades": 100,
+        "fold_statuses": [
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 0,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 1,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 2,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 3,
+            "model": "available"
+          },
+          {
+            "calibration": "sigmoid fitted on chronological validation",
+            "fold": 4,
+            "model": "available"
+          }
+        ],
+        "gross_return": 0.21376877015882,
+        "maximum_drawdown": -0.1556035426146657,
+        "net_return": -0.10073275360754863,
+        "pr_auc": 0.44119450342876193,
+        "pr_auc_status": "available",
+        "precision_at_k": 0.47,
+        "prediction_count": 300,
+        "prior_return_precision_at_k": 0.44,
+        "sample_count": 300,
+        "skipped_trades": 0,
+        "status": "complete",
+        "unavailable_label_count": 0,
+        "uncertainty": {
+          "method": "not estimated",
+          "reason": "session/block inference requires more out-of-sample sessions; independent-row resampling is prohibited"
+        }
+      }
+    }
+  ],
+  "stamp": "DEMO DATA \u2014 synthetic",
+  "title": "Pipeline validation on synthetic data \u2014 NOT evidence of market skill"
+}

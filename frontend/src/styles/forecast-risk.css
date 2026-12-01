@@ -1,0 +1,115 @@
+
+/* Prediction: connected risk plans and selected-stock investigation, not trade execution. */
+.prediction-top-status { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+.explanation-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; padding: 3px; background: var(--surface); }
+.explanation-switch button { border: 0; background: transparent; color: var(--muted); padding: 7px 12px; font-size: .72rem; cursor: pointer; border-radius: 2px; }
+.explanation-switch button[aria-pressed="true"] { background: var(--blue-wash); color: var(--ink); }
+.horizon-switch { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border: 1px solid var(--line); margin-bottom: 18px; background: var(--surface); }
+.horizon-switch button { min-width: 0; border: 0; border-right: 1px solid var(--line); background: transparent; text-align: left; padding: 13px 18px; cursor: pointer; }
+.horizon-switch button:last-child { border-right: 0; }
+.horizon-switch button[aria-pressed="true"] { background: var(--blue-wash); box-shadow: inset 0 -2px var(--blue); }
+.horizon-switch strong { display: block; font-size: .86rem; font-weight: 700; }
+.horizon-switch small { display: block; color: var(--muted); margin-top: 4px; font-size: .67rem; }
+.daily-learning-settings { color: var(--muted); font-size: .73rem; margin-top: 14px; }
+.daily-learning-settings > summary { cursor: pointer; width: fit-content; }
+.daily-learning-settings .daily-learning { margin-top: 10px; }
+.case-bias { display: flex; align-items: center; gap: 7px; margin-top: 10px; font-size: .72rem; color: var(--ink); }
+.case-bias i { display: block; height: 7px; width: 7px; border-radius: 50%; background: var(--amber); flex: 0 0 auto; }
+.case-bias[data-strength="strong"] i { background: var(--rise); }
+.case-bias[data-strength="weak"] i { background: var(--fall); }
+.forecast-probability { max-width: 155px; }
+.forecast-probability span { line-height: 1.5; margin-top: 4px; }
+.forecast-risk-plan { grid-column: 1/-1; min-width: 0; }
+.plan-caption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0 12px; }
+.plan-caption strong { font-size: .8rem; }
+.plan-caption span { font-size: .69rem; color: var(--muted); }
+.risk-levels { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); margin: 0; border: 1px solid var(--line); }
+.risk-levels > div { min-width: 0; padding: 14px 16px; border-right: 1px solid var(--line); }
+.risk-levels > div:last-child { border-right: 0; }
+.risk-levels dt { font-size: .72rem; color: var(--muted); }
+.risk-levels dd { font: 600 clamp(.95rem,1.4vw,1.25rem) var(--mono); color: var(--ink); margin: 10px 0 6px; overflow-wrap: anywhere; }
+.risk-levels small { display: block; color: var(--muted); font-size: .62rem; line-height: 1.5; }
+.risk-levels .entry-level { box-shadow: inset 0 2px var(--blue); }
+.risk-levels .stop-level { box-shadow: inset 0 2px var(--amber); }
+.risk-scenario-note { font-size: .68rem; line-height: 1.7; color: var(--muted); margin: 10px 0; }
+.risk-context-line { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: .71rem; color: var(--muted); }
+.risk-context-line strong { color: var(--ink); margin-left: 7px; font-variant-numeric: tabular-nums; }
+.plan-assumptions, .size-calculator { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 10px; color: var(--muted); font-size: .71rem; }
+.plan-assumptions summary, .size-calculator summary { cursor: pointer; width: fit-content; }
+.plan-assumptions p, .plan-assumptions li, .size-calculator p { font-size: .71rem; line-height: 1.8; max-width: 85ch; }
+.size-calculator form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 12px; align-items: end; margin-block: 12px; }
+.size-calculator label { display: grid; gap: 6px; }
+.size-calculator input { min-width: 0; width: 100%; color: var(--ink); background: var(--recess); border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; }
+.size-result { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 12px; background: var(--recess); }
+.size-result strong { color: var(--ink); font-size: .95rem; }
+.size-result p { flex-basis: 100%; margin: 0; }
+.risk-plan-missing { grid-column: 1/-1; color: var(--muted); font-size: .75rem; line-height: 1.7; }
+.forecast-evidence { font: inherit; gap: 12px 28px; }
+.forecast-evidence > span { min-width: 0; display: grid; gap: 5px; }
+.forecast-evidence b { margin: 0; }
+.forecast-evidence strong { font-size: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.forecast-evidence small { font-size: .64rem; color: var(--muted); }
+.forecast-card-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; grid-column: 1/-1; }
+.forecast-card-actions > span { color: var(--muted); font-size: .65rem; line-height: 1.6; max-width: 70ch; }
+.stock-context-panel { min-width: 0; }
+.stock-check-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.stock-check-heading h2 { font: 600 1.6rem var(--display); margin: 0; }
+.stock-check-heading p { color: var(--muted); font-size: .75rem; }
+.stock-check-section { padding-block: 24px; border-top: 1px solid var(--line); }
+.stock-check-section h3 { font-size: 1rem; margin: 0 0 12px; }
+.stock-check-section > p, .stock-check-section li { color: var(--muted); font-size: .76rem; line-height: 1.8; max-width: 85ch; }
+.context-measures, .fundamental-ratios { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 16px 0; border-block: 1px solid var(--line); }
+.context-measures > div, .fundamental-ratios > div { padding: 16px 20px 16px 0; min-width: 0; }
+.context-measures dt, .fundamental-ratios dt { color: var(--muted); font-size: .73rem; }
+.context-measures dd, .fundamental-ratios dd { color: var(--ink); font: 600 1rem var(--mono); margin: 8px 0 0; overflow-wrap: anywhere; }
+.fundamental-ratios small { display: block; color: var(--muted); font-size: .66rem; margin-top: 8px; line-height: 1.6; }
+.stock-check-section table { width: 100%; table-layout: fixed; font-size: .75rem; }
+.stock-check-section th, .stock-check-section td { white-space: normal; overflow-wrap: anywhere; padding: 14px 12px; text-align: left; }
+.stock-check-section th:first-child { width: 42%; }
+.valuation-gate { display: flex; gap: 32px; margin: 20px 0 10px; }
+.valuation-gate dt { color: var(--muted); font-size: .72rem; }
+.valuation-gate dd { margin: 6px 0 0; font-size: .78rem; }
+.source-stamp { display: block; color: var(--muted); font-size: .65rem; overflow-wrap: anywhere; line-height: 1.7; }
+.news-headlines { list-style: none; padding: 0; }
+.news-headlines li { padding: 16px 0; border-bottom: 1px solid var(--line); max-width: none; }
+.news-headlines a { display: block; color: var(--ink); font-size: .87rem; line-height: 1.7; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.news-headlines small { display: block; margin-top: 7px; color: var(--muted); font-size: .68rem; }
+.event-kind { display: inline-block; color: var(--muted); font-size: .65rem; border: 1px solid var(--line); padding: 3px 6px; margin-bottom: 8px; }
+@media (max-width: 780px) {
+  .prediction-heading { gap: 10px; margin-bottom: 14px; }
+  .prediction-top-status { justify-content: flex-start; gap: 10px; }
+  .explanation-switch button { min-height: 34px; padding: 5px 10px; }
+  .horizon-switch { margin-bottom: 12px; }
+  .horizon-switch button { min-height: 54px; padding: 10px; }
+  .horizon-switch strong { font-size: .78rem; }
+  .horizon-switch small { font-size: .62rem; }
+  .daily-learning-settings { margin-top: 10px; }
+  .prediction-tabs { gap: 10px; flex-wrap: wrap; justify-content: flex-start; margin-bottom: 12px; }
+  .prediction-tabs button { font-size: .71rem; padding: 10px 0; }
+  .prediction-scope { font-size: .68rem; line-height: 1.6; }
+  .forecast-row { gap: 14px 12px; }
+  .forecast-probability { max-width: 122px; }
+  .forecast-probability span { font-size: .62rem; }
+  .case-bias { font-size: .66rem; line-height: 1.6; }
+  .plan-caption { display: grid; gap: 5px; }
+  .plan-caption span { font-size: .66rem; line-height: 1.6; }
+  .risk-levels { grid-template-columns: repeat(6,minmax(0,1fr)); }
+  .risk-levels > div { grid-column: span 2; padding: 12px 10px; }
+  .risk-levels > div:nth-child(-n+2) { grid-column: span 3; border-bottom: 1px solid var(--line); }
+  .risk-levels > div:nth-child(2) { border-right: 0; }
+  .risk-levels dd { font-size: .97rem; margin-top: 8px; }
+  .risk-levels small { font-size: .64rem; }
+  .size-calculator form { grid-template-columns: 1fr 1fr; }
+  .size-calculator form > button { grid-column: 1/-1; min-height: 42px; }
+  .forecast-card-actions { gap: 10px; }
+  .forecast-card-actions > span { flex-basis: 100%; }
+  .stock-check-heading { flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .stock-check-heading h2 { font-size: 1.35rem; }
+  .stock-check-heading .secondary-button { min-height: 40px; }
+  .stock-check-section { padding-block: 20px; }
+  .context-measures, .fundamental-ratios { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .context-measures > div, .fundamental-ratios > div { padding: 14px 12px 14px 0; }
+  .context-measures dd, .fundamental-ratios dd { font-size: .9rem; }
+  .stock-check-section th, .stock-check-section td { padding: 10px 6px; font-size: .68rem; }
+  .news-headlines a { font-size: .79rem; }
+}

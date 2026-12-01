@@ -1,0 +1,137 @@
+{
+  "scope": "Phase 0 commands and expected exits, not results. Future D1 assertion is a proposal.",
+  "gates": [
+    {
+      "command": "git bundle create ../alphasentry-pre-upgrade.bundle --all",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git bundle verify ../alphasentry-pre-upgrade.bundle",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git status --porcelain -- . ':(exclude).local'",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git rev-list --count HEAD",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git log --graph --oneline -20",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git worktree list",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git show HEAD:backend/pyproject.toml",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git ls-tree -r --name-only HEAD backend/tests",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "ls backend/tests/*.py",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "git ls-files --others --exclude-standard -- 'backend/tests/*.py'",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "wc -w docs/*.md *.md",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "wc -l backend/src/alphasentry/*.py",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "working repository"
+    },
+    {
+      "command": "python -m pip install -e \"./backend[dev]\"",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "fresh detached HEAD"
+    },
+    {
+      "command": "pytest -q -rs",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "clean-root-final"
+    },
+    {
+      "command": "python -m pytest backend/tests -q -rs",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "clean-backend-final"
+    },
+    {
+      "command": "python -m pytest backend/tests -q -rs",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "dirty-backend-final"
+    },
+    {
+      "command": "python -m pytest backend/tests scripts/tests -q -rs",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "dirty-combined-final"
+    },
+    {
+      "command": "npm test --prefix frontend",
+      "expected_exit": 0,
+      "phase": 0,
+      "context": "frontend-final"
+    },
+    {
+      "command": "git grep -I -l -Ei \"(api[_-]?key|secret|bearer|authorization|eyJ[A-Za-z0-9_-]{10,}\\.)\" $(git rev-list --all) -- . ':(exclude,glob)**/.local/**'",
+      "expected_exit": [
+        0,
+        1
+      ],
+      "phase": 0,
+      "context": "reachable history, 0 matches found / 1 no matches"
+    },
+    {
+      "command": "git log --all --format= --diff-filter=A --name-only -- . ':(exclude,glob)**/.local/**' | grep -Ei \"\\.env|\\.pem|\\.key|id_rsa\"",
+      "expected_exit": [
+        0,
+        1
+      ],
+      "phase": 0,
+      "context": "added filenames, 0 matches found / 1 no matches"
+    },
+    {
+      "command": "python -c \"import httpx, feedparser; print('deps ok')\"",
+      "expected_exit": 0,
+      "phase": 1,
+      "context": "proposed post-install assertion, not yet in CI"
+    }
+  ]
+}

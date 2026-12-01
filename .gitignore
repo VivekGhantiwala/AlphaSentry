@@ -1,0 +1,47 @@
+# Private local state
+.local/
+docs/_work/
+
+# Private handoff, design and research notes; require owner approval to publish
+/START_HERE.md
+/DESIGN.md
+/alphasentry-research.md
+/alphasentry-design-research.md
+/alphasentry_feature_research.md
+/alphasentry_quant_signals_research.md
+/frontend/dom-review.mjs
+/frontend/shot-review.mjs
+
+# Vendor metadata is not licensed for redistribution
+/prototype/terminal/catalog.json
+
+# Dependencies, build outputs and test caches
+node_modules/
+.venv/
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.tsbuildinfo
+/frontend/vite.config.js
+/frontend/vite.config.d.ts
+dist/
+/frontend/demo-dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Secrets and local output
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Local quality reports and caches
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.json

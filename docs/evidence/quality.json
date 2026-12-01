@@ -1,0 +1,287 @@
+{
+  "backend": {
+    "covered_lines": 3918,
+    "excluded_lines": 0,
+    "missing_lines": 301,
+    "num_statements": 4219,
+    "percent_covered": 92.86560796397251,
+    "percent_covered_display": "93",
+    "percent_statements_covered": 92.86560796397251,
+    "percent_statements_covered_display": "93"
+  },
+  "basis": "Phase 4 local working tree; fixture tests, not hosted CI.",
+  "frontend": {
+    "branches": {
+      "covered": 950,
+      "pct": 67.23,
+      "skipped": 0,
+      "total": 1413
+    },
+    "branchesTrue": {
+      "covered": 0,
+      "pct": 100,
+      "skipped": 0,
+      "total": 0
+    },
+    "functions": {
+      "covered": 308,
+      "pct": 68.9,
+      "skipped": 0,
+      "total": 447
+    },
+    "lines": {
+      "covered": 740,
+      "pct": 76.52,
+      "skipped": 0,
+      "total": 967
+    },
+    "statements": {
+      "covered": 1039,
+      "pct": 75.07,
+      "skipped": 0,
+      "total": 1384
+    }
+  },
+  "modules": {
+    "__init__.py": {
+      "covered_lines": 0,
+      "excluded_lines": 0,
+      "missing_lines": 0,
+      "num_statements": 0,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100"
+    },
+    "api.py": {
+      "covered_lines": 396,
+      "excluded_lines": 0,
+      "missing_lines": 29,
+      "num_statements": 425,
+      "percent_covered": 93.17647058823529,
+      "percent_covered_display": "93",
+      "percent_statements_covered": 93.17647058823529,
+      "percent_statements_covered_display": "93"
+    },
+    "backtest.py": {
+      "covered_lines": 35,
+      "excluded_lines": 0,
+      "missing_lines": 5,
+      "num_statements": 40,
+      "percent_covered": 87.5,
+      "percent_covered_display": "88",
+      "percent_statements_covered": 87.5,
+      "percent_statements_covered_display": "88"
+    },
+    "context_schema.py": {
+      "covered_lines": 112,
+      "excluded_lines": 0,
+      "missing_lines": 0,
+      "num_statements": 112,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100"
+    },
+    "data.py": {
+      "covered_lines": 82,
+      "excluded_lines": 0,
+      "missing_lines": 7,
+      "num_statements": 89,
+      "percent_covered": 92.13483146067416,
+      "percent_covered_display": "92",
+      "percent_statements_covered": 92.13483146067416,
+      "percent_statements_covered_display": "92"
+    },
+    "data_check.py": {
+      "covered_lines": 49,
+      "excluded_lines": 0,
+      "missing_lines": 1,
+      "num_statements": 50,
+      "percent_covered": 98.0,
+      "percent_covered_display": "98",
+      "percent_statements_covered": 98.0,
+      "percent_statements_covered_display": "98"
+    },
+    "evaluation.py": {
+      "covered_lines": 104,
+      "excluded_lines": 0,
+      "missing_lines": 12,
+      "num_statements": 116,
+      "percent_covered": 89.65517241379311,
+      "percent_covered_display": "90",
+      "percent_statements_covered": 89.65517241379311,
+      "percent_statements_covered_display": "90"
+    },
+    "experiments.py": {
+      "covered_lines": 172,
+      "excluded_lines": 0,
+      "missing_lines": 20,
+      "num_statements": 192,
+      "percent_covered": 89.58333333333333,
+      "percent_covered_display": "90",
+      "percent_statements_covered": 89.58333333333333,
+      "percent_statements_covered_display": "90"
+    },
+    "features.py": {
+      "covered_lines": 47,
+      "excluded_lines": 0,
+      "missing_lines": 4,
+      "num_statements": 51,
+      "percent_covered": 92.15686274509804,
+      "percent_covered_display": "92",
+      "percent_statements_covered": 92.15686274509804,
+      "percent_statements_covered_display": "92"
+    },
+    "intelligence_api.py": {
+      "covered_lines": 397,
+      "excluded_lines": 0,
+      "missing_lines": 9,
+      "num_statements": 406,
+      "percent_covered": 97.78325123152709,
+      "percent_covered_display": "98",
+      "percent_statements_covered": 97.78325123152709,
+      "percent_statements_covered_display": "98"
+    },
+    "intelligence_contracts.py": {
+      "covered_lines": 31,
+      "excluded_lines": 0,
+      "missing_lines": 0,
+      "num_statements": 31,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100"
+    },
+    "intelligence_history.py": {
+      "covered_lines": 290,
+      "excluded_lines": 0,
+      "missing_lines": 9,
+      "num_statements": 299,
+      "percent_covered": 96.98996655518394,
+      "percent_covered_display": "97",
+      "percent_statements_covered": 96.98996655518394,
+      "percent_statements_covered_display": "97"
+    },
+    "market_data.py": {
+      "covered_lines": 96,
+      "excluded_lines": 0,
+      "missing_lines": 22,
+      "num_statements": 118,
+      "percent_covered": 81.35593220338983,
+      "percent_covered_display": "81",
+      "percent_statements_covered": 81.35593220338983,
+      "percent_statements_covered_display": "81"
+    },
+    "market_movers.py": {
+      "covered_lines": 208,
+      "excluded_lines": 0,
+      "missing_lines": 14,
+      "num_statements": 222,
+      "percent_covered": 93.69369369369369,
+      "percent_covered_display": "94",
+      "percent_statements_covered": 93.69369369369369,
+      "percent_statements_covered_display": "94"
+    },
+    "models.py": {
+      "covered_lines": 19,
+      "excluded_lines": 0,
+      "missing_lines": 5,
+      "num_statements": 24,
+      "percent_covered": 79.16666666666667,
+      "percent_covered_display": "79",
+      "percent_statements_covered": 79.16666666666667,
+      "percent_statements_covered_display": "79"
+    },
+    "move_explainer.py": {
+      "covered_lines": 324,
+      "excluded_lines": 0,
+      "missing_lines": 32,
+      "num_statements": 356,
+      "percent_covered": 91.01123595505618,
+      "percent_covered_display": "91",
+      "percent_statements_covered": 91.01123595505618,
+      "percent_statements_covered_display": "91"
+    },
+    "options.py": {
+      "covered_lines": 111,
+      "excluded_lines": 0,
+      "missing_lines": 15,
+      "num_statements": 126,
+      "percent_covered": 88.0952380952381,
+      "percent_covered_display": "88",
+      "percent_statements_covered": 88.0952380952381,
+      "percent_statements_covered_display": "88"
+    },
+    "prediction_service.py": {
+      "covered_lines": 267,
+      "excluded_lines": 0,
+      "missing_lines": 31,
+      "num_statements": 298,
+      "percent_covered": 89.59731543624162,
+      "percent_covered_display": "90",
+      "percent_statements_covered": 89.59731543624162,
+      "percent_statements_covered_display": "90"
+    },
+    "predictions.py": {
+      "covered_lines": 200,
+      "excluded_lines": 0,
+      "missing_lines": 18,
+      "num_statements": 218,
+      "percent_covered": 91.74311926605505,
+      "percent_covered_display": "92",
+      "percent_statements_covered": 91.74311926605505,
+      "percent_statements_covered_display": "92"
+    },
+    "repository.py": {
+      "covered_lines": 224,
+      "excluded_lines": 0,
+      "missing_lines": 11,
+      "num_statements": 235,
+      "percent_covered": 95.31914893617021,
+      "percent_covered_display": "95",
+      "percent_statements_covered": 95.31914893617021,
+      "percent_statements_covered_display": "95"
+    },
+    "risk.py": {
+      "covered_lines": 56,
+      "excluded_lines": 0,
+      "missing_lines": 11,
+      "num_statements": 67,
+      "percent_covered": 83.58208955223881,
+      "percent_covered_display": "84",
+      "percent_statements_covered": 83.58208955223881,
+      "percent_statements_covered_display": "84"
+    },
+    "stock_context.py": {
+      "covered_lines": 175,
+      "excluded_lines": 0,
+      "missing_lines": 19,
+      "num_statements": 194,
+      "percent_covered": 90.20618556701031,
+      "percent_covered_display": "90",
+      "percent_statements_covered": 90.20618556701031,
+      "percent_statements_covered_display": "90"
+    },
+    "technical.py": {
+      "covered_lines": 380,
+      "excluded_lines": 0,
+      "missing_lines": 13,
+      "num_statements": 393,
+      "percent_covered": 96.69211195928753,
+      "percent_covered_display": "97",
+      "percent_statements_covered": 96.69211195928753,
+      "percent_statements_covered_display": "97"
+    },
+    "upstox.py": {
+      "covered_lines": 143,
+      "excluded_lines": 0,
+      "missing_lines": 14,
+      "num_statements": 157,
+      "percent_covered": 91.0828025477707,
+      "percent_covered_display": "91",
+      "percent_statements_covered": 91.0828025477707,
+      "percent_statements_covered_display": "91"
+    }
+  }
+}

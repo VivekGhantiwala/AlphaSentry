@@ -1,0 +1,15 @@
+{
+  "bars_sha256": "f5a204a307dc9b005d44e9e2f2b0bd71d4301030a9d4314beea52889ad4ed245",
+  "calendar": "300 generated weekdays ending 2026-09-30; not an exchange calendar",
+  "catalog_sha256": "e569e3e383a0a74923dcc5ba396d6442423e5a91e8b2387033de96dddb6aa551",
+  "data_mode": "synthetic",
+  "generator": "alphasentry-demo-v1",
+  "limitations": [
+    "Independent random walks are software fixtures, not market evidence.",
+    "Weekdays are not a certified exchange calendar.",
+    "Model outputs do not establish predictive skill."
+  ],
+  "planted_signal": false,
+  "seed": 20261120,
+  "source": "AlphaSentry independently generated demo fixture"
+}

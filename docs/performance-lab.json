@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-02",
+  "environment": {
+    "os": "win32",
+    "chromium": "156.0.8078.4",
+    "node": "v22.14.0",
+    "build": "Vite production preview, loopback API",
+    "conditions": "Unthrottled; fresh browser context per run; no field traffic"
+  },
+  "limitations": "Local lab only. Not field Core Web Vitals, INP, or a Lighthouse score. LCP/CLS captured at model-chain readiness.",
+  "runs": [
+    {
+      "device": "desktop",
+      "run": 1,
+      "lcp": 980,
+      "cls": 0.00219624834979022,
+      "longTasks": [],
+      "domContentLoadedMs": 69.79999999981374,
+      "loadMs": 69.79999999981374,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "run": 2,
+      "lcp": 224,
+      "cls": 0.00219624834979022,
+      "longTasks": [],
+      "domContentLoadedMs": 62.40000000037253,
+      "loadMs": 62.5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "device": "desktop",
+      "run": 3,
+      "lcp": 224,
+      "cls": 0.00219624834979022,
+      "longTasks": [],
+      "domContentLoadedMs": 57.200000000186265,
+      "loadMs": 57.5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "device": "phone",
+      "run": 1,
+      "lcp": 160,
+      "cls": 0.043717431099930364,
+      "longTasks": [],
+      "domContentLoadedMs": 57,
+      "loadMs": 57.09999999962747,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "device": "phone",
+      "run": 2,
+      "lcp": 112,
+      "cls": 0.043717431099930364,
+      "longTasks": [],
+      "domContentLoadedMs": 59.5,
+      "loadMs": 59.60000000055879,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "device": "phone",
+      "run": 3,
+      "lcp": 164,
+      "cls": 0.043717431099930364,
+      "longTasks": [],
+      "domContentLoadedMs": 57.5,
+      "loadMs": 57.5,
+      "overflow": false,
+      "errors": []
+    }
+  ]
+}

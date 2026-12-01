@@ -1,0 +1,7 @@
+{
+  "elapsed_seconds": 19.927571,
+  "excluded_from_byte_comparison": true,
+  "nondeterministic_fields": [
+    "elapsed_seconds"
+  ]
+}
