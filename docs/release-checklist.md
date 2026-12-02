@@ -1,6 +1,6 @@
 # Release checklist
 
-**Status, 2026-11-21: machine-prepared local candidate; public release NOT approved.** Local Git commits and MIT licence exist. No remote, push, deployment, public repository, public demo, social post, pin, or resume claim is authorized by this checklist.
+**Status, 2026-11-21: draft local candidate; public release NOT approved.** Local Git commits and MIT licence exist. No remote, push, deployment, public repository, public demo, social post, pin, or resume claim is authorized by this checklist.
 
 ## Historical local checks
 

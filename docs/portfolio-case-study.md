@@ -1,12 +1,12 @@
 # Signal Room: what does a 48% result tell us?
 
-> **Machine-prepared draft · pending owner walkthrough.** Independent portfolio project. This describes the implementation, not the owner's personal experience or a trading record.
+> **Draft · pending owner walkthrough.** Independent portfolio project. This describes the implementation, not the owner's personal experience or a trading record.
 
 ## Problem
 
-On a chart, a candle, a forecast and an option payoff can all look like statements about the same stock. They answer different questions. A candle records an observation; a forecast is a claim issued with a cutoff; a payoff is arithmetic under specified assumptions. When the three share a screen, the hardest interface decision is often what **not** to show. A missing forecast displayed as zero looks like a confident prediction. A fictional bar substituted during a provider outage looks like history.
+On a chart, a candle, a forecast and an option payoff can all look like statements about the same stock, even though each answers a different question. A candle records an observation. A forecast is a claim made at some cutoff, before anyone knows the answer. A payoff is arithmetic under assumptions someone chose. Put all three on one screen and the hardest part stops being the chart — it's deciding what to leave off. A missing forecast drawn as zero reads like a confident guess. A fictional bar slipped in during an outage reads like history.
 
-Signal Room makes those differences inspectable. A reviewer can select a fictional instrument, examine the bars behind its chart, and trace an evaluation result back to the selection rule in Python. The project is useful if that route still works when the model fails to beat a simple baseline.
+Signal Room makes those differences something a reviewer can click into. Pick a fictional instrument, look at the bars behind its chart, follow an evaluation result back to the selection rule that produced it in Python. The project earns its place only if that trail still holds when the model fails to beat a simple baseline.
 
 ## Constraints
 

@@ -1,6 +1,6 @@
 # Signal Room — five-minute walkthrough
 
-Machine-prepared rehearsal script; not a record of an owner demonstration. Times are a pacing budget, not measured delivery time. Read the quoted text while doing the actions. Use only the offline demo. Before the five minutes, start `npm run demo` in the prepared environment and open `http://127.0.0.1:4175/demo.html`. Keep the evaluation report and verification JSON open in two other tabs. If the synthetic badge or fixture source is missing, stop rather than switch to another feed.
+Draft rehearsal script, not a record of an owner demonstration. The timings below are a pacing budget, not a measured delivery. Read the quoted part while you do the action next to it. Use only the offline demo. Before you start, run `npm run demo` in the prepared environment, then open `http://127.0.0.1:4175/demo.html`, with the evaluation report and verification JSON open in two other tabs. If the synthetic badge or the fixture source is missing, stop there instead of switching to another feed.
 
 ### 0:00–0:45 · Signal Room → source and table
 

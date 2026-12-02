@@ -1,6 +1,6 @@
 # Owner QA: defend the software, not a trading claim
 
-Machine-prepared rehearsal prompts. After the dash is expected substance, **not an owner's answer**. Pick a question, show code or a fixture, and explain the limit in your own words. No personal experience, completed rehearsal or sign-off is inferred. Sections cover every Python module under `backend/src/alphasentry`, including the package initializer.
+Draft rehearsal prompts. Text after the dash is expected substance, not an owner's own answer. Pick a question, show the code or a fixture, then explain the limit in your own words. Nothing here implies personal experience, a completed rehearsal, or sign-off. Sections cover every Python module under `backend/src/alphasentry`, including the package initializer.
 
 ## `__init__.py`
 
